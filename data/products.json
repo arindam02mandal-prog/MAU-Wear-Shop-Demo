@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "MAU Motion Pant",
+    "sku": "MP-001",
+    "price": 2499,
+    "cogs": 900,
+    "colors": ["black","olive","silver"],
+    "sizes": ["S","M","L","XL"],
+    "stockByWarehouse": {"DHK": 8, "BLR": 12},
+    "images": ["assets/p1a.jpg","assets/p1b.jpg","assets/p1c.jpg"],
+    "description": "All-day performance with tailored fit."
+  },
+  {
+    "id": 2,
+    "name": "MAU City Chino",
+    "sku": "CC-002",
+    "price": 2299,
+    "cogs": 850,
+    "colors": ["black","olive","silver"],
+    "sizes": ["S","M","L","XL"],
+    "stockByWarehouse": {"DHK": 5, "BLR": 4},
+    "images": ["assets/p2a.jpg","assets/p2b.jpg","assets/p2c.jpg"],
+    "description": "Elevated chino with stretch."
+  },
+  {
+    "id": 3,
+    "name": "MAU Trail Tech",
+    "sku": "TT-003",
+    "price": 2699,
+    "cogs": 1000,
+    "colors": ["black","olive","silver"],
+    "sizes": ["S","M","L","XL"],
+    "stockByWarehouse": {"DHK": 16, "BLR": 9},
+    "images": ["assets/p3a.jpg","assets/p3b.jpg","assets/p3c.jpg"],
+    "description": "Trail-capable, city-ready."
+  }
+]

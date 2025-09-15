@@ -1,0 +1,4 @@
+id,name,sku,moq,price,leadTimeDays,contact
+SUP1,Bengal Textiles,MP-001,50,320,7,bt@example.com
+SUP2,South Looms,CC-002,40,300,10,sl@example.com
+SUP3,TrailWorks,TT-003,60,350,12,tw@example.com

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "B01",
+    "date": "2024-11-15T10:00:00.000Z",
+    "author": "Sartaj",
+    "title_en": "Why Pants Matter More Than You Think",
+    "title_bn": "প্যান্ট কেন এত গুরুত্বপূর্ণ",
+    "body_en": "We obsess over the details—fabric, fit, function—so you can move with confidence.",
+    "body_bn": "আমরা খুঁটিনাটি ব্যাপারগুলোর প্রতি যত্নশীল—ফ্যাব্রিক, ফিট, ফাংশন—যাতে আপনি আত্মবিশ্বাসের সাথে চলতে পারেন।"
+  },
+  {
+    "id": "B02",
+    "date": "2025-01-10T10:00:00.000Z",
+    "author": "Sahil",
+    "title_en": "The MAU Story",
+    "title_bn": "এটাই MAU-র গল্প",
+    "body_en": "Built for the modern city. Inspired by movement. Crafted to last.",
+    "body_bn": "আধুনিক শহরের জন্য তৈরি। গতিতে অনুপ্রাণিত। দীর্ঘস্থায়ীভাবে নির্মিত।"
+  }
+]
