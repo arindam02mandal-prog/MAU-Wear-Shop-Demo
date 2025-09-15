@@ -21,17 +21,43 @@ function setupRoutes(){
   Router.register("/checkout", ()=>PublicPages.checkout());
   Router.register("/blog", ()=>PublicPages.blog());
 
-  Router.register("/admin", ()=>location.hash="#/admin/dashboard");
-  Router.register("/admin/dashboard", ()=>AdminPages.dashboard());
-  Router.register("/admin/orders", ()=>AdminPages.orders());
-  Router.register("/admin/inventory", ()=>AdminPages.inventory());
-  Router.register("/admin/suppliers", ()=>AdminPages.suppliers());
-  Router.register("/admin/po", ()=>AdminPages.po());
-  Router.register("/admin/hr", ()=>AdminPages.hr());
-  Router.register("/admin/crm", ()=>AdminPages.crm());
-  Router.register("/admin/analytics", ()=>AdminPages.analytics());
-  Router.register("/admin/compliance", ()=>AdminPages.compliance());
-  Router.register("/admin/settings", ()=>AdminPages.settings());
+   Router.register("/", ()=>PublicPages.home());
+  Router.register("/product", (id)=>PublicPages.product(id));
+  Router.register("/cart", ()=>PublicPages.cart());
+  Router.register("/checkout", ()=>PublicPages.checkout());
+  Router.register("/blog", ()=>PublicPages.blog());
+
+  // This single handler will now manage all '/admin' related routes
+  Router.register("/admin", (param) => {
+    // The 'param' would be 'dashboard', 'orders', 'inventory', etc.
+    if (!param || param === "dashboard") {
+      AdminPages.dashboard();
+    } else if (param === "orders") {
+      AdminPages.orders();
+    } else if (param === "inventory") {
+      AdminPages.inventory();
+    } else if (param === "suppliers") {
+      AdminPages.suppliers();
+    } else if (param === "po") {
+      AdminPages.po();
+    } else if (param === "hr") {
+      AdminPages.hr();
+    } else if (param === "crm") {
+      AdminPages.crm();
+    } else if (param === "analytics") {
+      AdminPages.analytics();
+    } else if (param === "compliance") {
+      AdminPages.compliance();
+    } else if (param === "settings") {
+      AdminPages.settings();
+    } else {
+      // Fallback for any unknown admin sub-paths, default to dashboard
+      AdminPages.dashboard();
+    }
+  });
+
+  Router.setNotFound(()=>document.getElementById("app").innerHTML=`<p>Not found</p>`);
+  Router.start();
 
   Router.setNotFound(()=>document.getElementById("app").innerHTML=`<p>Not found</p>`);
   Router.start();
