@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAU Wear — Redefining Pants. Redefining Confidence.</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <a href="#/">
+          <span id="brand-logo">MAU Wear</span>
+        </a>
+        <span class="tagline" id="brand-tagline">Redefining Pants. Redefining Confidence.</span>
+      </div>
+      <nav class="nav">
+        <a href="#/">Shop</a>
+        <a href="#/blog">Blog</a>
+        <a href="#/admin/dashboard" class="admin-link">Admin</a>
+        <a href="#/cart" class="cart-link">Cart <span id="cart-count" class="badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>About MAU Wear</strong>
+        <p>Founded by <span id="founders">Sartaj & Sahil</span>. Purpose-built pants for modern movement.</p>
+      </div>
+      <div>
+        <strong>Trust & Security</strong>
+        <div class="trust-badges">
+          <span class="badge-soft">SSL Secured</span>
+          <span class="badge-soft">30-day Returns</span>
+          <span class="badge-soft">Encrypted Checkout</span>
+        </div>
+      </div>
+      <div class="watermark">Crafted by Àrî</div>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <div id="chatbot">
+    <button id="chat-toggle" class="chat-toggle">💬</button>
+    <div id="chat-window" class="chat-window hidden">
+      <div class="chat-header">MAU Assistant</div>
+      <div id="chat-log" class="chat-log"></div>
+      <div class="chat-input-row">
+        <input id="chat-input" type="text" placeholder="Ask about returns, order status..." />
+        <button id="chat-send" class="btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Vendor libs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+  <!-- App (ES modules) -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
